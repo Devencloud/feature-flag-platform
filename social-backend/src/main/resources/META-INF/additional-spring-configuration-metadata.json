@@ -1,0 +1,27 @@
+{"properties": [
+  {
+    "name": "app.jwt.secret",
+    "type": "java.lang.String",
+    "description": "A description for 'app.jwt.secret'"
+  },
+  {
+    "name": "app.jwt.access-token-minutes",
+    "type": "java.lang.String",
+    "description": "A description for 'app.jwt.access-token-minutes'"
+  },
+  {
+    "name": "app.jwt.refresh-token-days",
+    "type": "java.lang.String",
+    "description": "A description for 'app.jwt.refresh-token-days'"
+  },
+  {
+    "name": "flag.sdk.key",
+    "type": "java.lang.String",
+    "description": "A description for 'flag.sdk.key'"
+  },
+  {
+    "name": "flag.sdk.base-url",
+    "type": "java.lang.String",
+    "description": "A description for 'flag.sdk.base-url'"
+  }
+]}

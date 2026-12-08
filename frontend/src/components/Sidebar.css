@@ -1,0 +1,163 @@
+/* Sidebar */
+
+.sidebar {
+  position: sticky;
+  top: 0;
+  flex-shrink: 0;
+  width: 240px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 14px;
+  background: var(--surface);
+  border-right: 1px solid var(--line);
+  transition: width 180ms ease;
+}
+
+.sidebar.collapsed {
+  width: 72px;
+}
+
+/* Sidebar header */
+
+.sidebar-header {
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 0 8px;
+  margin-bottom: 30px;
+}
+
+.sidebar-brand {
+  font-family: "Sora", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.sidebar-toggle {
+  padding: 6px 10px;
+  font-size: 17px;
+}
+
+/* Navigation */
+
+.sidebar-nav {
+  height: auto;
+  display: grid;
+  gap: 7px;
+  border: 0;
+}
+
+.sidebar-link {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 0 12px;
+  color: var(--muted);
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background 150ms ease, color 150ms ease;
+}
+
+.sidebar-link:hover {
+  color: var(--text);
+  background: var(--surface-hover);
+}
+
+.sidebar-link.active {
+  color: var(--text);
+  background: var(--accent-soft);
+}
+
+.sidebar-icon {
+  width: 20px;
+  flex-shrink: 0;
+  text-align: center;
+  font-size: 19px;
+}
+
+/* Collapsed state */
+
+.sidebar.collapsed .sidebar-header {
+  justify-content: center;
+  padding: 0;
+}
+
+.sidebar.collapsed .sidebar-link {
+  justify-content: center;
+  padding: 0;
+}
+
+/* Responsive */
+
+@media (max-width: 640px) {
+  .sidebar {
+    width: 190px;
+  }
+
+  .sidebar.collapsed {
+    width: 60px;
+  }
+}
+
+
+.sidebar-admin {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 22px 20px;
+  border-bottom: 1px solid var(--line);
+  overflow: hidden;
+}
+
+.sidebar-admin-label {
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.sidebar-admin-email {
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+  padding: 16px;
+  border-top: 1px solid var(--line);
+}
+
+.sidebar-logout {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 12px 14px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #d99b9b;
+  font-family: inherit;
+  font-size: 14px;
+  cursor: pointer;
+  text-align: left;
+  transition: background 0.2s;
+}
+
+.sidebar-logout:hover {
+  background: rgba(217, 155, 155, 0.1);
+}
+
+a.sidebar-brand {
+  color: var(--text);
+  text-decoration: none;
+}
