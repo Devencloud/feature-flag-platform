@@ -152,8 +152,3 @@ Unit and integration tests for the SDK live in `flag-sdk/src/test`.
 2. Run `node rollout-test.mjs`. Set the `BASE_URL` environment variable to choose which social-backend it targets.
 3. The enabled count should be close to 20, and identical on every rerun.
 
-## Known limitations
-
-- The server's configuration cache is per instance, so running several instances would need cache invalidation between them.
-- The SDK does not yet log failed syncs.
-- There is no audit log or rollback of flag changes.
